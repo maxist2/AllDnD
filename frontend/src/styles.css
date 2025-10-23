@@ -1,0 +1,16 @@
+.ajustada {
+  width: fit-content;
+  padding-right: 0px;
+}
+.alg-end {
+  align-items: end;
+  align-content: end;
+  text-align: end;
+  align-self: end;
+}
+.alg-spaciado {
+  justify-content: space-evenly;
+}
+.alg-center {
+  align-items: center;
+}

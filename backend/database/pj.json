@@ -1,0 +1,124 @@
+{
+  "pj1": {
+    "Datos": {
+      "nombre": "Sin Nombre",
+      "jugador": "Maxist2",
+      "clase1": "Guerrero",
+      "clase2": "none",
+      "nivel1": 3,
+      "nivel2": 0,
+      "niveltotal": 3,
+      "raza": "Humano",
+      "trasfondo": "Soldado",
+      "alineamiento": "Legal Bueno",
+      "experiencia": 900
+    },
+    "Habilidades": {
+      "str": { "val": 16, "mod": 3 },
+      "dex": { "val": 12, "mod": 1 },
+      "con": { "val": 14, "mod": 2 },
+      "int": { "val": 10, "mod": 0 },
+      "wis": { "val": 11, "mod": 0 },
+      "cha": { "val": 9, "mod": -1 }
+    },
+    "Combate": {
+      "CA": 17,
+      "iniciativa": 1,
+      "velocidad": 9,
+      "puntosGolpe": {
+        "maximos": 28,
+        "actuales": 24,
+        "dadosGolpe": "3d10"
+      },
+      "muerte": {
+        "exitos": 0,
+        "fallos": 0
+      }
+    },
+    "Competencias": {
+      "bono": 2,
+      "salvaciones": {
+        "fuerza": true,
+        "destreza": false,
+        "constitucion": true,
+        "inteligencia": false,
+        "sabiduria": false,
+        "carisma": false
+      },
+      "habilidades": {
+        "atletismo": true,
+        "acrobacias": false,
+        "sigilo": false,
+        "arcano": false,
+        "historia": false,
+        "investigacion": false,
+        "naturaleza": false,
+        "religion": false,
+        "percepcion": true,
+        "supervivencia": true,
+        "persuasion": false,
+        "intimidacion": true,
+        "engaño": false,
+        "interpretacion": false,
+        "medicina": false,
+        "tratoAnimales": false
+      },
+      "idiomas": ["Común", "Enano"],
+      "herramientas": ["Juegos de dados", "Vehículos terrestres"]
+    },
+    "Ataques": [
+      {
+        "nombre": "Espada larga",
+        "bonoAtaque": 5,
+        "daño": "1d8 + 3",
+        "tipo": "cortante"
+      },
+      {
+        "nombre": "Ballesta ligera",
+        "bonoAtaque": 3,
+        "daño": "1d8 + 1",
+        "tipo": "perforante"
+      }
+    ],
+    "Equipo": {
+      "armas": ["Espada larga", "Ballesta ligera", "Daga"],
+      "armaduras": ["Cota de malla"],
+      "mochila": [
+        "Raciones (5 días)",
+        "Cuerda 15m",
+        "Antorchas (5)",
+        "Pedernal y acero"
+      ],
+      "oro": 25
+    },
+    "Personalidad": {
+      "rasgos": "Sigo las órdenes al pie de la letra.",
+      "ideales": "Disciplina y deber por encima de todo.",
+      "vinculos": "Mi escuadrón caído, que juro honrar.",
+      "defectos": "Difícilmente confío en extraños."
+    },
+    "Apariencia": {
+      "edad": 32,
+      "altura": "1.80m",
+      "peso": "85kg",
+      "ojos": "marrones",
+      "pelo": "negro",
+      "piel": "trigueña"
+    },
+    "Conjuros": {
+      "atributo": "INT",
+      "CD": 12,
+      "bonoAtaque": 4,
+      "espacios": {
+        "nivel1": { "totales": 2, "usados": 0 }
+      },
+      "trucos": ["Luz", "Prestidigitación"],
+      "nivel1": ["Escudo", "Detectar magia"]
+    },
+    "Notas": {
+      "historia": "Exsoldado del ejército de Breland. Buscado por traición.",
+      "aliados": ["Capitán Daren", "Hermano menor Lio"],
+      "misiones": ["Probar su inocencia", "Encontrar al traidor de su unidad"]
+    }
+  }
+}
