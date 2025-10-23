@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Badge, Card, Col, Row } from "react-bootstrap";
+import { Badge, Card, Col, ProgressBar, Row } from "react-bootstrap";
 
 interface Personaje {
   alineamiento: string;
@@ -30,15 +30,18 @@ const Pj_info = () => {
   if (!Datos) {
     return null;
   }
-
+  const XP_TABLE: number[] = [
+    0, 300, 900, 2700, 6500, 14000, 23000, 34000, 48000, 64000, 85000, 100000,
+    120000, 140000, 165000, 195000, 225000, 265000, 305000, 355000,
+  ];
   //   Incluye:
 
   //  Nombre del personaje
-  //  Clase y nivel (por ejemplo: Guerrero nivel 3)
-  //  Trasfondo (origen o historia antes de ser aventurero)
-  //  Jugador (tu nombre)
-  //  Raza (elfo, humano, tiefling, etc.)
-  //  Alineamiento (por ejemplo: Caótico bueno)
+  //  Clase y nivel
+  //  Trasfondo
+  //  Jugador
+  //  Raza
+  //  Alineamiento
   //  Puntos de experiencia (XP)
 
   return (
@@ -55,10 +58,10 @@ const Pj_info = () => {
         </Card.Header>
 
         <Card.Body>
-          <table>
+          <table className="w-100">
             <tbody>
-              <div className="d-flex justify-content-between align-items-center">
-                <div className="nivel1 d-flex gap-2">
+              <tr className="d-flex justify-content-between flex-wrap">
+                <tr className="nivel1 d-flex ">
                   <h5>
                     <Badge bg="secondary" text="xl">
                       {Datos.clase1}
@@ -69,10 +72,10 @@ const Pj_info = () => {
                       Lv.{Datos.nivel1}
                     </Badge>
                   </h5>
-                </div>
+                </tr>
 
-                <div
-                  className={`nivel2 d-flex gap-2 ${
+                <tr
+                  className={`nivel2 d-flex  ${
                     Datos.clase2 === "none" ? "d-none" : ""
                   }`}
                 >
@@ -86,8 +89,25 @@ const Pj_info = () => {
                       Lv.{Datos.nivel2}
                     </Badge>
                   </h5>
-                </div>
-              </div>
+                </tr>
+              </tr>
+
+              <tr>
+                <ProgressBar
+                  className="w-100"
+                  now={Number(
+                    (
+                      ((Datos.experiencia -
+                        (XP_TABLE[Datos.niveltotal - 1] ?? 0)) /
+                        ((XP_TABLE[Datos.niveltotal] ??
+                          XP_TABLE[XP_TABLE.length - 1]) -
+                          (XP_TABLE[Datos.niveltotal - 1] ?? 0))) *
+                      100
+                    ).toFixed(2)
+                  )}
+                  label={`${Datos.experiencia} XP`}
+                />
+              </tr>
             </tbody>
           </table>
         </Card.Body>
